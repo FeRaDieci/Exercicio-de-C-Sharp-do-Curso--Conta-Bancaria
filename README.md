@@ -31,7 +31,9 @@
 
 <h3>Execução</h3>
 
-Para encontrar o caminho do projeto sem o próprio arquivo entre na pasta e clique no caminho dela no topo do Explorador de Arquivos (o exemplo usa o caminho do projeto de outro repositório do meu github):
+- Entre na pasta do repositório que você salvou, em seguida entre na pasta "Bank Account"
+
+- Para encontrar o caminho do projeto sem o próprio arquivo entre na pasta e clique no caminho dela no topo do Explorador de Arquivos (o exemplo usa o caminho do projeto de outro repositório do meu github):
 <img width="1794" height="992" alt="image" src="https://github.com/user-attachments/assets/d7ce1802-a37d-478c-9630-2fc38649c19b" />
 
 - Substitua "Caminho da pasta do projeto\PastaProjeto" pelo caminho copiado no Explorador de Arquivos (as aspas só são necessárias caso alguma parte do caminho contenha espaços)
