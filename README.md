@@ -33,11 +33,14 @@
 
 - Entre na pasta do repositório que você salvou, em seguida entre na pasta "Bank Account"
 
-- Para encontrar o caminho do projeto sem o próprio arquivo entre na pasta e clique no caminho dela no topo do Explorador de Arquivos (o exemplo usa o caminho do projeto de outro repositório do meu github):
+- Para encontrar o caminho do projeto sem o próprio arquivo entre na pasta e clique no caminho dela no topo do Explorador de Arquivos e copie com Ctrl + C (o exemplo usa o caminho do projeto de outro repositório do meu github):
 <img width="1794" height="992" alt="image" src="https://github.com/user-attachments/assets/d7ce1802-a37d-478c-9630-2fc38649c19b" />
 
-- Substitua "Caminho da pasta do projeto\PastaProjeto" pelo caminho copiado no Explorador de Arquivos (as aspas só são necessárias caso alguma parte do caminho contenha espaços)
-- Abra o seu Prompt de Comando (CMD) e digite o caminho correto, parecido com o abaixo:
+
+- Abra o seu Prompt de Comando (CMD)
+- No canto superior direito do bloco abaixo há um botão para copiar o comando, mas recomendo que digite ele letra por letra mas substituindo o "Caminho da pasta do projeto\PastaProjeto" pelo caminho correto que você copiou anteriormente
+- As aspas no caminho do arquivo são necessárias apenas se o caminho conter espaços
+
 ```cmd
 cd /d "Caminho da pasta do projeto\BankAccount"
 dotnet run --project BankAccount.csproj
