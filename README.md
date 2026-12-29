@@ -1,4 +1,4 @@
-<h1 align="center" style="font-weight: bold;">Curso de C#: Básico de Orientação a Objetos 🧱</h1>
+<h1 align="center" style="font-weight: bold;">Curso de C#: Exercício de Fixação: Conta Bancária 🏧</h1>
 
 <p align="center">
  <a href="#technologies">Tecnologias</a> • 
