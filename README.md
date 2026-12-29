@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-    <b>Esse repositório é o exercício de fixação do capítulo de construtores, palavra-chave this, sobrecarga e encapsulamento do curso que estou fazendo de C#. Os projects, a solution, e outros nomes próprios estão em inglês por que eu estive treinando meu inglês</b>
+    <b>Esse repositório é o exercício de fixação do capítulo de construtores, palavra-chave this, sobrecarga e encapsulamento do curso que estou fazendo de C#. Os projects, a solution, e outros nomes próprios estão em inglês por que eu estive treinando meu inglês </b>
 </p>
 
 <h2 id="technologies">💻 Tecnologias</h2>
