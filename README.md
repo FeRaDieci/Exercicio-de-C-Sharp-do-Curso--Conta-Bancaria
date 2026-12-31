@@ -14,14 +14,14 @@
 <h2 id="technologies">💻 Tecnologias</h2>
 
 - Linguagem C#
-- .NET SDK 11
+- .NET SDK 10 (Suporte a longo prazo)
 - Microsoft Visual Studio 18
 
 <h2 id="started">🚀 Como utilizar</h2>
 
 <h3>Pré requisitos</h3>
 
-- Baixar o [.NET SDK 11](https://dotnet.microsoft.com/en-us/download)
+- Baixar o [.NET SDK 10](https://dotnet.microsoft.com/en-us/download)
 - Baixar e descompactar o arquivo ZIP do repositório no botão verde Code na página do repositório
 <img width="950" height="685" alt="image" src="https://github.com/user-attachments/assets/ba489a76-cf19-4f06-b8df-def2bb796116" />
 
